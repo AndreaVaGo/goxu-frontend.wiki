@@ -21,7 +21,8 @@ Se llega desde la sección "Próximos eventos" de la página de Inicio, con el e
 
 ## Capturas
 
-[<img src="https://github.com/user-attachments/assets/7293772b-c51b-4927-9dc7-b76e666e8ad9" width="400" alt="Vista del Calendario de eventos">](https://github.com/user-attachments/assets/7293772b-c51b-4927-9dc7-b76e666e8ad9)
+<img width="130" height="230" alt="calendario" src="https://github.com/user-attachments/assets/918e9f75-c46c-48ba-adcf-79a195950940" />
+
 
 
 ## Entidades involucradas
