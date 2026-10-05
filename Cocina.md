@@ -30,7 +30,6 @@ El **Dashboard de Cocina** (`/cocina`) es un tablero tipo Kanban con 4 columnas 
 | `GET` | `/api/orders` | Cargar los pedidos del tablero (filtrable por `status`) |
 | `PUT` | `/api/orders/{id}/status` | Mover un pedido entre columnas, incluido pasarlo a `DELAYED` |
 
-> Todavía no conectado: los pedidos son mock data local en `KitchenDashboardView.vue`.
 
 ## Cómo probarlo
 
