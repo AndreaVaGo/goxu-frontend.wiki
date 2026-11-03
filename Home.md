@@ -2,7 +2,7 @@
 
 ## ¿Qué contiene este repositorio?
 
-En este repositorio encontramos el **frontend** del proyecto Goxu, desarrollado con **Vue 3**, **Vite** y **Tailwind CSS**. Es la web que usan los clientes del restaurante y el personal (cocina, motoristas y administración). Todos los datos los obtiene de la [API del backend](https://github.com/FactoriaF5-Asturias/project-p5-digital-academy-team2-restaurant-backend/wiki).
+En este repositorio encontramos el **frontend** del proyecto Goxu, desarrollado con **Vue 3**, **Vite** y **Tailwind CSS**. Es la web que usan los clientes del restaurante y el personal (cocina, motoristas y administración). Todos los datos los obtiene de la [API del backend](https://github.com/AndreaVaGo/goxu-backend/wiki).
 
 ## Objetivo del negocio
 
